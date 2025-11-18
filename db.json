@@ -1,0 +1,62 @@
+{
+  "product": [
+    {
+      "name": "Iphone",
+      "price": "5000",
+      "img": "blob:http://localhost:5173/385e81b1-17f1-4c95-bdda-4a0783a21e86",
+      "desc": "Best phone with best perfomance",
+      "id": "28f3"
+    },
+    {
+      "id": "a1b2",
+      "name": "Samsung Galaxy",
+      "price": "4500",
+      "img": "blob:http://localhost:5173/4c7f3a12-8ecd-491b-b5a3-f8a9e74d21b5",
+      "desc": "Premium Android smartphone with amazing camera"
+    },
+    {
+      "id": "c3d4",
+      "name": "MacBook Pro",
+      "price": "12000",
+      "img": "blob:http://localhost:5173/9e2a5b67-3f8c-4d12-a7b5-c8d3e92f45a1",
+      "desc": "Powerful laptop for professionals and creatives"
+    },
+    {
+      "id": "e5f6",
+      "name": "Nike Air Max",
+      "price": "800",
+      "img": "blob:http://localhost:5173/7b1c9d34-2a8f-4e56-b3c7-a9d8e74f21c6",
+      "desc": "Comfortable sports shoes for daily wear"
+    },
+    {
+      "id": "g7h8",
+      "name": "Sony Headphones",
+      "price": "1500",
+      "img": "blob:http://localhost:5173/5d2e8a91-6b3c-4f78-a2b4-c9e7f83d21a7",
+      "desc": "High-quality wireless headphones with noise cancellation"
+    },
+    {
+      "name": "Canon Cameras",
+      "price": "8000",
+      "img": "blob:http://localhost:5173/8f3a6b21-4c7d-4e89-a5b2-d9e7f43c21a8",
+      "desc": "Professional DSLR camera for photography enthusiasts",
+      "id": "i9j0"
+    },
+    {
+      "id": "e0a0",
+      "name": "iphone",
+      "price": "xsxkm",
+      "img": "blob:http://localhost:5173/cb2e9a0a-587a-404e-96d0-827f4b6219cb",
+      "desc": "skmxkmxk"
+    }
+  ],
+  "cart": [
+    {
+      "id": "a1b2",
+      "name": "Samsung Galaxy",
+      "price": "4500",
+      "img": "blob:http://localhost:5173/4c7f3a12-8ecd-491b-b5a3-f8a9e74d21b5",
+      "desc": "Premium Android smartphone with amazing camera"
+    }
+  ]
+}
